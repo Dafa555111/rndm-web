@@ -1,0 +1,23 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "title": "Item Satu",
+      "description": "Deskripsi singkat untuk item pertama. Ganti sesuai kebutuhan.",
+      "category": "umum"
+    },
+    {
+      "id": 2,
+      "title": "Item Dua",
+      "description": "Deskripsi singkat untuk item kedua.",
+      "category": "contoh"
+    },
+    {
+      "id": 3,
+      "title": "Item Tiga",
+      "description": "Deskripsi singkat untuk item ketiga.",
+      "category": "umum"
+    }
+  ]
+}
+
